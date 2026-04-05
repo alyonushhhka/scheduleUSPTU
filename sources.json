@@ -1,0 +1,38 @@
+[
+    {
+        "name": "БАГи-22-03",
+        "search_type": "group",
+        "query": "БАГи-22-03",
+        "priority": 2,
+        "enabled": true,
+        "filial": 1,
+        "kaf": null,
+        "kaf_name": "",
+        "kid": null,
+        "vak": null
+    },
+    {
+        "name": "Гумерова В.И. (ИТМ)",
+        "search_type": "teacher",
+        "query": "Гумерова В.И.",
+        "priority": 1,
+        "enabled": true,
+        "filial": 1,
+        "kaf": 84,
+        "kaf_name": "ИТМ",
+        "kid": 30243,
+        "vak": null
+    },
+    {
+        "name": "Коледин С.Н. (ИТМ)",
+        "search_type": "teacher",
+        "query": "Коледин С.Н.",
+        "priority": 3,
+        "enabled": true,
+        "filial": 1,
+        "kaf": 84,
+        "kaf_name": "ИТМ",
+        "kid": 24905,
+        "vak": null
+    }
+]
